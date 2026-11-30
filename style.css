@@ -545,3 +545,11 @@ footer.wrap .footer-motto {
     text-align: center;
   }
 }
+
+.flytrap-credit {
+  margin: -4px 0 12px;
+  color: var(--muted);
+  font-size: 11px;
+}
+.flytrap-credit a { text-decoration: underline; text-underline-offset: 2px; }
+footer.wrap .footer-motto { font-size: 14px; font-style: italic; }
