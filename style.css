@@ -554,7 +554,7 @@ footer.wrap .footer-motto {
 .flytrap-credit a { text-decoration: underline; text-underline-offset: 2px; }
 footer.wrap .footer-motto { font-size: 14px; font-style: italic; }
 
-.hero-tagline { text-wrap: balance; }
+.hero-tagline { font-size: clamp(1.1rem, 2vw, 1.55rem); text-wrap: balance; }
 .flytrap-figure { margin: 0 0 14px; }
 .flytrap-figure .flytrap-image { margin: 0; }
 .principles .flytrap-figure .flytrap-credit {
