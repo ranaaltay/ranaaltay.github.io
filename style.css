@@ -564,3 +564,10 @@ footer.wrap .footer-motto { font-size: 14px; font-style: italic; }
   font-size: 9px;
   line-height: 1.35;
 }
+
+@media (max-width: 620px) {
+  footer.wrap .footer-motto {
+    white-space: nowrap;
+    font-size: min(14px, calc((100vw - 40px) / 32));
+  }
+}
